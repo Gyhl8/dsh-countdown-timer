@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-countdown-timer
+      name: '@local/dsh-countdown-timer'

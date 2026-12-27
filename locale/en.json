@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Countdown timer",
+    "description": "Adds a pausable, resumable countdown timer to the sidebar with presets and custom hours, minutes, and seconds. When time is up, the app plays a chime and shows a reminder card; if notification permission is already granted and the app is in the background, it also sends a system notification without asking for permission itself. Timer state is kept on this device and survives panel switches; reminders require the app to stay running."
+  }
+}
