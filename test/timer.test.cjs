@@ -426,3 +426,20 @@ test('the client dictionary includes every key used by the timer and alert', () 
     }
   } finally { app.dispose(); }
 });
+
+test('the bundle manifest targets DSH 0.4 while keeping both plugin entry points', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'package.json'), 'utf8'));
+  assert.equal(manifest.name, '@local/dsh-countdown-timer');
+  assert.equal(manifest.version, '1.1.0');
+  assert.equal(manifest.engines.dsh, '^0.4.0-rc.1');
+  assert.equal(manifest.exports['.'], './index.js');
+  assert.equal(manifest.exports['./client'], './client.js');
+  assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml');
+  assert.equal(manifest.dsh.client.platform, 'web');
+});
+
+test('the reminder uses the DSH 0.4 frame-scoped overlay inset', () => {
+  assert.match(source, /\.dsh-timer-alert-layer \{\\n  position: absolute;\\n  top: max\(24px, var\(--dsh-frame-overlay-top, 24px\)\);/);
+  assert.match(source, /\.dsh-timer-alert-layer \{ top: max\(16px, var\(--dsh-frame-overlay-top, 16px\)\); \}/);
+  assert.doesNotMatch(source, /\.dsh-timer-alert-layer \{\\n  position: fixed;/);
+});

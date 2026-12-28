@@ -1,4 +1,4 @@
-# 倒计时提醒1.0.0
+# 倒计时提醒
 
 DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计时器放到左侧导航栏，到点时播放提示音并弹出提醒卡片。
 
@@ -30,7 +30,8 @@ DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计
 
 ## 开发与验证
 
-- 运行环境：Windows 桌面版 DeepSeek Harness `0.3.0-rc.4`。
+- 兼容版本：DeepSeek Harness `0.4.0-rc.1` 及以上、`0.5.0` 以下（`engines.dsh: ^0.4.0-rc.1`）。本版在 Windows 桌面版的 `0.4.0-rc.1` 上验证。
+- 升级说明：`1.1.0` 适配 DSH `0.4.0-rc.1` 的插件引擎校验。到点提醒改为在 `shell.overlay` 内定位，并遵循宿主的 `--dsh-frame-overlay-top` 顶部安全距离，避开 Windows 标题栏和全屏切换时的标题区。原有界面扩展点、主题变量与本机存储键 `dsh-countdown-timer:v1` 保持兼容，已有计时设置在升级后仍可恢复。
 - 包结构：`index.js` 是 Host 空入口；`client.js` 含倒计时引擎、界面、合成提示音和通知；`locale/` 提供中英文插件元数据；`icon.svg` 为原创秒表图标。
 - 客户端只依赖浏览器模块表中的 `react`，样式仅使用 `--dsw-alias-*`、`--dsw-radius-*`、`--dsw-font-family` 等宿主主题变量，无网络请求。
 - 语法检查：`node --check dsh-countdown-timer/client.js`。
@@ -39,6 +40,3 @@ DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计
 ## Adapting for other themes
 
 The plugin follows the host light/dark theme tokens automatically. Its sidebar mark and alert artwork are self-contained SVG; reminder sound is generated locally and no data leaves the device.
-## 作者提醒
-- 建议先试一下自定义下载，网址：https://github.com/Gyhl8/dsh-countdown-timer
-- 这是作者第一次尝试开发DSH插件，欢迎在issue里反馈指出，感谢理解与支持
