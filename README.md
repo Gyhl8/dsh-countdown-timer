@@ -1,4 +1,4 @@
-# 倒计时提醒1.0
+# 倒计时提醒1.0.0
 
 DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计时器放到左侧导航栏，到点时播放提示音并弹出提醒卡片。
 
@@ -39,3 +39,6 @@ DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计
 ## Adapting for other themes
 
 The plugin follows the host light/dark theme tokens automatically. Its sidebar mark and alert artwork are self-contained SVG; reminder sound is generated locally and no data leaves the device.
+## 作者提醒
+- 建议先试一下自定义下载，网址：https://github.com/Gyhl8/dsh-countdown-timer
+- 这是作者第一次尝试开发DSH插件，欢迎在issue里反馈指出，感谢理解与支持
