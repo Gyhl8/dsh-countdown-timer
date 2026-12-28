@@ -1,4 +1,3 @@
-<img width="491" height="506" alt="屏幕截图 2026-12-28 102135" src="https://github.com/user-attachments/assets/b1cdfee0-0df1-4c0d-8fc8-a13d886e75d6" />
 # 倒计时提醒1.1.0
 
 DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计时器放到左侧导航栏，到点时播放提示音并弹出提醒卡片。
