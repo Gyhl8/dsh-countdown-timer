@@ -12,7 +12,7 @@ DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计
 * **系统通知（尽力而为）**：插件不会主动弹出通知权限请求。仅当运行环境已经授予通知权限且应用不在前台时，到点会额外发送一条系统通知；未授权、不支持或被系统拦截时，应用内提醒仍然有效。
 * **后台计时**：倒计时基于结束时间戳计算，不依赖界面刷新；切换到插件、插件市场、会话或其他面板时继续计时。左侧导航项在计时中会显示剩余时间，暂停为琥珀色，到点为红色「到点」。若系统休眠或对后台窗口进行定时器节流，到点结算和提示音可能顺延，恢复后按实际截止时间立即结算。
 * **本机恢复**：计时状态保存在当前页面的 localStorage（键名 `dsh-countdown-timer:v1`）。刷新或重新打开页面后会继续未结束的计时；若应用关闭期间已到点，重新打开时会直接显示到点提醒卡片。
-
+<img width="491" height="506" alt="761624584-19246b47-6ce9-4801-85e3-b5b90d6f1488" src="https://github.com/user-attachments/assets/8df8760d-cde6-4a9b-a177-fe1274122204" />
 ### &#x20;安装
 
 适用版本：DeepSeek Harness 0.4.0-rc.1 及以上、0.5.0 以下。
@@ -64,3 +64,8 @@ DeepSeek Harness 的倒计时插件。它把一个可暂停、可继续的倒计
 
 The plugin follows the host light/dark theme tokens automatically. Its sidebar mark and alert artwork are self-contained SVG; reminder sound is generated locally and no data leaves the device.
 
+## 反馈
+
+这是作者第一次开发 DSH 插件。使用中遇到问题或有建议，欢迎在 GitHub 仓库的 Issues 中反馈：
+
+https://github.com/Gyhl8/dsh-countdown-timer/issues
