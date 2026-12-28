@@ -43,3 +43,4 @@ The plugin follows the host light/dark theme tokens automatically. Its sidebar m
 ## 作者提醒
 - 建议先进行自定义下载，网址：https://github.com/Gyhl8/dsh-countdown-timer
 - 这是作者第一次尝试开发DSH插件，如果有问题，欢迎在issue中反馈指出，感谢理解支持
+- 昨夜开发出1.0.0，但发现第二天DSH更新导致不能使用，于是赶紧更新了1.1.0o(╥﹏╥)o
